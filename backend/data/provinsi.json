@@ -1,0 +1,324 @@
+{
+ "as_of": "8 Juni 2026",
+ "source": "Data BGN via IDN Times",
+ "provinsi": [
+  {
+   "nama": "Aceh",
+   "lat": 4.7,
+   "lng": 96.7,
+   "sppg": 737,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sumatera Utara",
+   "lat": 2.1,
+   "lng": 99.5,
+   "sppg": 1592,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sumatera Barat",
+   "lat": -0.7,
+   "lng": 100.8,
+   "sppg": 446,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Riau",
+   "lat": 0.3,
+   "lng": 101.7,
+   "sppg": 775,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Kepulauan Riau",
+   "lat": 3.9,
+   "lng": 108.1,
+   "sppg": 263,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Jambi",
+   "lat": -1.6,
+   "lng": 103.6,
+   "sppg": 234,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Bengkulu",
+   "lat": -3.8,
+   "lng": 102.3,
+   "sppg": 175,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sumatera Selatan",
+   "lat": -3.3,
+   "lng": 104.0,
+   "sppg": 850,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Kep. Bangka Belitung",
+   "lat": -2.7,
+   "lng": 106.4,
+   "sppg": 106,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Lampung",
+   "lat": -4.6,
+   "lng": 105.4,
+   "sppg": 1209,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Banten",
+   "lat": -6.4,
+   "lng": 106.1,
+   "sppg": 1403,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "DKI Jakarta",
+   "lat": -6.2,
+   "lng": 106.8,
+   "sppg": 667,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Jawa Barat",
+   "lat": -6.9,
+   "lng": 107.6,
+   "sppg": 6721,
+   "stunting": null,
+   "catatan": "Provinsi dengan SPPG terbanyak secara nasional."
+  },
+  {
+   "nama": "Jawa Tengah",
+   "lat": -7.2,
+   "lng": 110.1,
+   "sppg": 4590,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "DI Yogyakarta",
+   "lat": -7.8,
+   "lng": 110.4,
+   "sppg": 461,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Jawa Timur",
+   "lat": -7.5,
+   "lng": 112.2,
+   "sppg": 4340,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Bali",
+   "lat": -8.4,
+   "lng": 115.2,
+   "sppg": 277,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Nusa Tenggara Barat",
+   "lat": -8.6,
+   "lng": 117.4,
+   "sppg": 871,
+   "stunting": 29.8,
+   "catatan": null
+  },
+  {
+   "nama": "Nusa Tenggara Timur",
+   "lat": -8.7,
+   "lng": 121.1,
+   "sppg": 339,
+   "stunting": 37.0,
+   "catatan": "Prevalensi stunting tertinggi dalam daftar, tetapi jumlah dapurnya jauh di bawah provinsi Jawa."
+  },
+  {
+   "nama": "Kalimantan Barat",
+   "lat": 0.0,
+   "lng": 111.5,
+   "sppg": 566,
+   "stunting": 26.8,
+   "catatan": null
+  },
+  {
+   "nama": "Kalimantan Tengah",
+   "lat": -1.7,
+   "lng": 113.4,
+   "sppg": 136,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Kalimantan Selatan",
+   "lat": -3.1,
+   "lng": 115.3,
+   "sppg": 312,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Kalimantan Timur",
+   "lat": 0.5,
+   "lng": 116.4,
+   "sppg": 326,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Kalimantan Utara",
+   "lat": 3.1,
+   "lng": 116.0,
+   "sppg": 67,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sulawesi Utara",
+   "lat": 0.6,
+   "lng": 124.0,
+   "sppg": 203,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Gorontalo",
+   "lat": 0.7,
+   "lng": 122.4,
+   "sppg": 117,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sulawesi Tengah",
+   "lat": -1.4,
+   "lng": 121.4,
+   "sppg": 239,
+   "stunting": 26.1,
+   "catatan": null
+  },
+  {
+   "nama": "Sulawesi Barat",
+   "lat": -2.8,
+   "lng": 119.2,
+   "sppg": 225,
+   "stunting": 35.4,
+   "catatan": null
+  },
+  {
+   "nama": "Sulawesi Selatan",
+   "lat": -3.7,
+   "lng": 120.0,
+   "sppg": 892,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Sulawesi Tenggara",
+   "lat": -4.1,
+   "lng": 122.2,
+   "sppg": 328,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Maluku",
+   "lat": -3.2,
+   "lng": 130.1,
+   "sppg": 124,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Maluku Utara",
+   "lat": 1.6,
+   "lng": 127.8,
+   "sppg": 125,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Papua Barat",
+   "lat": -1.3,
+   "lng": 133.2,
+   "sppg": 65,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Papua Barat Daya",
+   "lat": -1.0,
+   "lng": 131.5,
+   "sppg": 48,
+   "stunting": 30.5,
+   "catatan": null
+  },
+  {
+   "nama": "Papua",
+   "lat": -2.5,
+   "lng": 140.0,
+   "sppg": 92,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Papua Tengah",
+   "lat": -3.9,
+   "lng": 136.4,
+   "sppg": 36,
+   "stunting": null,
+   "catatan": null
+  },
+  {
+   "nama": "Papua Pegunungan",
+   "lat": -4.1,
+   "lng": 138.9,
+   "sppg": 14,
+   "stunting": null,
+   "catatan": "Provinsi dengan SPPG paling sedikit secara nasional."
+  },
+  {
+   "nama": "Papua Selatan",
+   "lat": -7.5,
+   "lng": 139.5,
+   "sppg": 20,
+   "stunting": null,
+   "catatan": null
+  }
+ ],
+ "sumber": {
+  "sppg": {
+   "judul": "IDN Times, mengutip data BGN per 8 Juni 2026",
+   "url": "https://www.idntimes.com/news/indonesia/data-sebaran-sppg-di-indonesia-per-juni-2026-jawa-barat-terbanyak-00-fcqw5-7lsnkw"
+  },
+  "stunting": {
+   "judul": "Suara.com, Juni 2026",
+   "url": "https://amp.suara.com/news/2026/06/17/163521/guru-besar-ui-bongkar-keanehan-program-mbg-data-stunting-dan-lokasi-dapur-tak-nyambung"
+  },
+  "konteks": {
+   "judul": "Kompas.id: analisis BRIN dan LPEM FEB UI",
+   "url": "https://www.kompas.id/artikel/mbg-diusulkan-hanya-untuk-siswa-sekolah-rakyat"
+  }
+ }
+}

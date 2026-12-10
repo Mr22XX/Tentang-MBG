@@ -1,0 +1,26 @@
+{
+  "name": "tentang-mbg",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --no-deprecation ./node_modules/vite/bin/vite.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "leaflet": "1.9.4",
+    "react-leaflet": "4.2.1",
+    "three": "0.160.0",
+    "@react-three/fiber": "8.15.12",
+    "@react-three/drei": "9.92.7",
+    "gsap": "3.12.5"
+  },
+  "devDependencies": {
+    "vite": "5.0.10",
+    "@vitejs/plugin-react": "4.2.1"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.9.6"
+  }
+}

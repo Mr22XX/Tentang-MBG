@@ -1,0 +1,15 @@
+# Frontend (Node / Vite)
+node_modules/
+dist/
+*.log
+
+# Backend (Rust)
+target/
+
+# Lingkungan & editor
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
