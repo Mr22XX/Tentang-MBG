@@ -1,11 +1,23 @@
 #!/usr/bin/env bash
 # Dijalankan oleh Cloudflare saat build (Linux). Tidak perlu dijalankan di Windows.
-set -e
-if ! command -v cargo >/dev/null; then
-  curl https://sh.rustup.rs -sSf | sh -s -- -y --profile minimal
-  . "$HOME/.cargo/env"
+set -euo pipefail
+
+echo "===== [1/4] Menyiapkan Rust ====="
+# Selalu pakai rustup sendiri: cargo bawaan image build bisa versi lama dan tanpa rustup.
+if [ ! -x "$HOME/.cargo/bin/rustup" ]; then
+  curl https://sh.rustup.rs -sSf | sh -s -- -y --profile minimal --default-toolchain stable
 fi
+export PATH="$HOME/.cargo/bin:$PATH"
+rustup default stable
 rustup target add wasm32-unknown-unknown
+rustc --version; cargo --version
+
+echo "===== [2/4] Build frontend ====="
 (cd frontend && npm ci && npx vite build)
-cargo install -q worker-build
+
+echo "===== [3/4] Install worker-build ====="
+cargo install --locked worker-build
+
+echo "===== [4/4] Build backend Rust ke WebAssembly ====="
 (cd backend && worker-build --release)
+echo "===== Build selesai ====="
